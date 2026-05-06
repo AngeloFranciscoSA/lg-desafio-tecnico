@@ -2,12 +2,13 @@
 
 namespace App\Models;
 
+use Database\Factories\ProdutividadeFactory;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
 class Produtividade extends Model
 {
-    /** @use HasFactory<\Database\Factories\ProdutividadeFactory> */
+    /** @use HasFactory<ProdutividadeFactory> */
     use HasFactory;
 
     protected $fillable = [
